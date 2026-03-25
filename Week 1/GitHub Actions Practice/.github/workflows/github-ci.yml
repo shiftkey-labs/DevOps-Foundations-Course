@@ -59,5 +59,3 @@ jobs:
     # Hint: Use pytest to run your test cases
     - name: Run tests
       run: pytest
-
-# Remember to remove the '#' to uncomment lines when filling in the placeholders
